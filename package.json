@@ -1,0 +1,24 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "smoke": "npx playwright test tests/UiBasics.spec.js",
+    "tag": "npx playwright test tests/UiBasics.spec.js --grep smoke"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "allure-commandline": "^2.37.0",
+    "allure-playwright": "^3.6.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "exceljs": "^4.4.0"
+  }
+}
